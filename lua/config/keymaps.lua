@@ -25,7 +25,7 @@ keymap("n", "<C-Right>", ":vertical resize +2<CR>")
 keymap("n", "<leader>nh", ":nohl<CR>")
 
 -- Diagnostics
-keymap("n", "<leader>e", vim.diagnostic.open_float)
+keymap("n", "<leader>d", vim.diagnostic.open_float)
 keymap("n", "[d", vim.diagnostic.goto_prev)
 keymap("n", "]d", vim.diagnostic.goto_next)
 
