@@ -10,6 +10,8 @@ return {
 					typescript = { "prettier" },
 					typescriptreact = { "prettier" }, -- TSX
 					javascript = { "prettier", stop_after_first = true },
+					css = { "prettier" },
+					scss = { "prettier" },
 				},
 				------------ Allow format on Save
 				-- format_on_save = {
